@@ -121,7 +121,7 @@ jobs:
           # to the newest release, whose plugin API differs from the one viv
           # targets (docs/stability.md). Move both pins together.
           tools: composer:2.10.2
-      - uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2.90.6
+      - uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
         with:
           tool: nextest
       # Offline: the 54 network tests fetch real dists and took the longest
