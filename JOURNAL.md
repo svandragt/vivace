@@ -1975,3 +1975,11 @@ the fallback to PATH. bench-ab of main against that branch put every warm and
 no-op time within tolerance (laravel warm 41.1 to 37.4 ms, no-op 6.9 to
 6.9 ms). The release's `v0` move now uses a `RELEASE_TAG_TOKEN` secret and
 warns instead of failing; it is untested until a release edits a workflow.
+
+## 2026-12-09: restore the dependency audit
+
+The `cargo deny` failure on #416 came from the existing lockfile. Update
+`url` and `pin-project-lite` in both lockfiles, and raise the minimum Serde
+and `serde_json` versions for the yanks and advisories found by a fresh
+scan. The fuzz lockfile also needed the patched `rustls-webpki` and
+`webpki-root-certs` releases. Keep the existing audit policy.
