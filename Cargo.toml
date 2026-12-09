@@ -54,8 +54,8 @@ futures = "0.3.34"
 md5 = "0.8.1"
 regex = "1.13.1"
 reqwest = { version = "0.13.4", default-features = false, features = ["rustls", "http2", "stream", "gzip", "form"] }
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = { version = "1.0.151", features = ["preserve_order", "raw_value"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order", "raw_value"] }
 sha1 = "0.11.0"
 sha2 = "0.11.0"
 tar = { version = "0.4.46", default-features = false }
