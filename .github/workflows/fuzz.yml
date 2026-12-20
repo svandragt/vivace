@@ -42,7 +42,7 @@ jobs:
       # libraries: libstdc++.so.6" (exit 127) — every nightly run did, from
       # the day this workflow landed. Off devbox the runner's own libstdc++
       # is found, and both jobs then build the same runnable binary.
-      - uses: taiki-e/install-action@ddbdb3c12fbe943b2930a6348dda5ca57d70454f # v2.90.18
+      - uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # v2.91.3
         with:
           tool: cargo-fuzz
       # `--target` is explicit because cargo-fuzz defaults to the triple it
@@ -80,7 +80,7 @@ jobs:
       # directly rather than devbox.json.
       - run: rustup toolchain install nightly --profile minimal
       # Off devbox for the libstdc++ reason in fuzz-build above (#194).
-      - uses: taiki-e/install-action@ddbdb3c12fbe943b2930a6348dda5ca57d70454f # v2.90.18
+      - uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # v2.91.3
         with:
           tool: cargo-fuzz
       # Only `seeds/` is passed: it's tracked, whereas `corpus/` is
